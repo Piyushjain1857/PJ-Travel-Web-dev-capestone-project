@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PJ Travel - Explore the World</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Accessibility skip link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header and Navigation -->
+    <header class="header">
+      <div class="container navbar">
+        <a href="#home" class="logo">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"
+            />
+          </svg>
+          <span>PJ Travel</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="menu-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="Menu">
+            <title>Menu</title>
+            <path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" />
+          </svg>
+        </label>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#itinerary">Itinerary</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <!-- Hero Banner -->
+      <section id="home" class="banner">
+        <div class="banner-content">
+          <h1>Explore the World with PJ Travel</h1>
+          <p>
+            Discover beautiful destinations, enjoy exciting adventures and make
+            unforgettable memories with your loved ones.
+          </p>
+          <a href="#packages" class="btn">Start Your Journey</a>
+        </div>
+      </section>
+
+      <!-- Popular Destinations -->
+      <section id="destinations" class="section bg-light">
+        <div class="container">
+          <h2>Popular Destinations</h2>
+          <p class="section-intro">
+            Choose from our popular holiday destinations in India and around the
+            world.
+          </p>
+
+          <div class="grid">
+            <article class="card">
+              <img
+                src="images/maldives.jpg"
+                alt="Clear turquoise water and white sandy beach in the Maldives"
+                width="1280"
+                height="730"
+                loading="lazy"
+              />
+              <h3>Maldives</h3>
+              <p>Enjoy beautiful beaches and clear blue water.</p>
+              <a
+                href="#maldives-package"
+                class="card-link"
+                aria-label="View Package for Maldives"
+                >View Package</a
+              >
+            </article>
+
+            <article class="card">
+              <img
+                src="images/paris.jpg"
+                alt="Eiffel Tower framed by spring blossoms in Paris"
+                width="1280"
+                height="853"
+                loading="lazy"
+              />
+              <h3>Paris</h3>
+              <p>Explore famous landmarks and romantic streets.</p>
+              <a
+                href="#paris-package"
+                class="card-link"
+                aria-label="View Package for Paris"
+                >View Package</a
+              >
+            </article>
+
+            <article class="card">
+              <img
+                src="images/bali.jpg"
+                alt="Traditional water temple by a calm lake in Bali"
+                width="1280"
+                height="853"
+                loading="lazy"
+              />
+              <h3>Bali</h3>
+              <p>Discover tropical beaches and beautiful temples.</p>
+              <a
+                href="#bali-package"
+                class="card-link"
+                aria-label="View Package for Bali"
+                >View Package</a
+              >
+            </article>
+
+            <article class="card">
+              <img
+                src="images/newyork.jpg"
+                alt="New York City skyline and Empire State Building at dusk"
+                width="1280"
+                height="962"
+                loading="lazy"
+              />
+              <h3>New York</h3>
+              <p>Experience the excitement of city life.</p>
+              <a
+                href="#newyork-package"
+                class="card-link"
+                aria-label="View Package for New York"
+                >View Package</a
+              >
+            </article>
+
+            <article class="card">
+              <img
+                src="images/manali.jpg"
+                alt="Snowy mountain peaks and pine trees in Manali"
+                width="1280"
+                height="853"
+                loading="lazy"
+              />
+              <h3>Manali</h3>
+              <p>Enjoy snowy mountains and peaceful valleys.</p>
+              <a
+                href="#manali-package"
+                class="card-link"
+                aria-label="View Package for Manali"
+                >View Package</a
+              >
+            </article>
+
+            <article class="card">
+              <img
+                src="images/goa.jpg"
+                alt="Palm trees along a rocky coastal beach in Goa"
+                width="1280"
+                height="853"
+                loading="lazy"
+              />
+              <h3>Goa</h3>
+              <p>Relax on beaches and enjoy local culture.</p>
+              <a
+                href="#goa-package"
+                class="card-link"
+                aria-label="View Package for Goa"
+                >View Package</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tour Packages -->
+      <section id="packages" class="section">
+        <div class="container">
+          <h2>Our Tour Packages</h2>
+          <p class="section-intro">
+            Browse our sample tour packages. All prices shown are sample
+            starting rates for project demonstration.
+          </p>
+
+          <div class="grid">
+            <article id="maldives-package" class="card package-card">
+              <h3>Maldives Escape</h3>
+              <p class="duration">5 Days / 4 Nights</p>
+              <p>
+                A peaceful island getaway with calm lagoons, sandy beaches, and
+                lagoon views.
+              </p>
+              <p class="price">₹45,000</p>
+              <ul>
+                <li>Hotel accommodation</li>
+                <li>Daily breakfast</li>
+                <li>Island sightseeing</li>
+                <li>Airport transportation</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn"
+                aria-label="Enquire Now about Maldives Escape"
+                >Enquire Now</a
+              >
+            </article>
+
+            <article id="paris-package" class="card package-card">
+              <h3>Paris Discovery</h3>
+              <p class="duration">7 Days / 6 Nights</p>
+              <p>
+                Visit iconic monuments, art museums, and charming cafes across
+                Paris.
+              </p>
+              <p class="price">₹85,000</p>
+              <ul>
+                <li>Hotel accommodation</li>
+                <li>Daily breakfast</li>
+                <li>City sightseeing tour</li>
+                <li>Local transportation</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn"
+                aria-label="Enquire Now about Paris Discovery"
+                >Enquire Now</a
+              >
+            </article>
+
+            <article id="bali-package" class="card package-card">
+              <h3>Bali Adventure</h3>
+              <p class="duration">6 Days / 5 Nights</p>
+              <p>
+                Experience scenic beaches, lush green terraces, and historic
+                temples in Bali.
+              </p>
+              <p class="price">₹40,000</p>
+              <ul>
+                <li>Hotel accommodation</li>
+                <li>Daily breakfast</li>
+                <li>Temple sightseeing</li>
+                <li>Airport transportation</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn"
+                aria-label="Enquire Now about Bali Adventure"
+                >Enquire Now</a
+              >
+            </article>
+
+            <article id="newyork-package" class="card package-card">
+              <h3>New York Tour</h3>
+              <p class="duration">7 Days / 6 Nights</p>
+              <p>
+                Explore busy avenues, famous skyscrapers, parks, and cultural
+                landmarks.
+              </p>
+              <p class="price">₹95,000</p>
+              <ul>
+                <li>Hotel accommodation</li>
+                <li>Daily breakfast</li>
+                <li>City sightseeing</li>
+                <li>Local transportation</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn"
+                aria-label="Enquire Now about New York Tour"
+                >Enquire Now</a
+              >
+            </article>
+
+            <article id="manali-package" class="card package-card">
+              <h3>Manali Trip</h3>
+              <p class="duration">4 Days / 3 Nights</p>
+              <p>
+                Enjoy fresh mountain air, snow-covered views, and fun valley
+                excursions.
+              </p>
+              <p class="price">₹12,000</p>
+              <ul>
+                <li>Hotel accommodation</li>
+                <li>Breakfast and dinner</li>
+                <li>Valley sightseeing</li>
+                <li>Bus transportation</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn"
+                aria-label="Enquire Now about Manali Trip"
+                >Enquire Now</a
+              >
+            </article>
+
+            <article id="goa-package" class="card package-card">
+              <h3>Goa Holiday</h3>
+              <p class="duration">3 Days / 2 Nights</p>
+              <p>
+                Spend a relaxing weekend by the sea exploring beaches and
+                coastal forts.
+              </p>
+              <p class="price">₹10,000</p>
+              <ul>
+                <li>Hotel accommodation</li>
+                <li>Daily breakfast</li>
+                <li>Beach sightseeing</li>
+                <li>Local transportation</li>
+              </ul>
+              <a
+                href="#contact"
+                class="btn"
+                aria-label="Enquire Now about Goa Holiday"
+                >Enquire Now</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sample Travel Itinerary -->
+      <section id="itinerary" class="section bg-light">
+        <div class="container">
+          <h2>Sample Travel Itinerary</h2>
+          <p class="section-intro">
+            Four-day Manali Trip plan designed for a comfortable and memorable
+            mountain holiday.
+          </p>
+
+          <ol class="itinerary-list">
+            <li>
+              <h3>Day 1: Arrival and hotel check-in</h3>
+              <p>
+                Reach Manali in the morning, check in to your mountain-view
+                hotel, enjoy welcome tea, and relax after the journey. Includes
+                evening leisure time near the river and dinner at the hotel.
+              </p>
+            </li>
+            <li>
+              <h3>Day 2: Local sightseeing and Mall Road</h3>
+              <p>
+                After breakfast, visit Hadimba Devi Temple, Vashisht Hot
+                Springs, and Van Vihar Park. Spend the evening walking, trying
+                local snacks, and shopping along Mall Road.
+              </p>
+            </li>
+            <li>
+              <h3>Day 3: Solang Valley and adventure activities</h3>
+              <p>
+                Travel to Solang Valley after an early breakfast to enjoy
+                panoramic snow peaks, photography, and optional outdoor
+                activities such as paragliding, zorbing, and ropeway rides.
+              </p>
+            </li>
+            <li>
+              <h3>Day 4: Breakfast and return journey</h3>
+              <p>
+                Have a warm breakfast at the hotel, pack your luggage, check out
+                by 11:00 AM, and board your return transport with unforgettable
+                mountain memories.
+              </p>
+            </li>
+          </ol>
+
+          <div class="highlights">
+            <div class="highlight-item">
+              <h3>Best Season</h3>
+              <p>October to June</p>
+            </div>
+            <div class="highlight-item">
+              <h3>Pickup &amp; Drop</h3>
+              <p>Delhi / Chandigarh</p>
+            </div>
+            <div class="highlight-item">
+              <h3>Meal Plan</h3>
+              <p>Daily Breakfast &amp; Dinner</p>
+            </div>
+            <div class="highlight-item">
+              <h3>Packing Tip</h3>
+              <p>Warm Jacket &amp; Walking Shoes</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us -->
+      <section id="why-us" class="section">
+        <div class="container">
+          <h2>Why Choose Us</h2>
+          <p class="section-intro">
+            Simple reasons students, families, and group travellers trust PJ
+            Travel for their holidays.
+          </p>
+
+          <div class="features">
+            <article class="feature-box">
+              <h3>Affordable Tour Packages</h3>
+              <p>
+                Well-planned trips with transparent sample pricing crafted for
+                college groups and families.
+              </p>
+              <ul>
+                <li>Clear package cost with no hidden charges</li>
+                <li>Budget-friendly domestic and international options</li>
+              </ul>
+            </article>
+
+            <article class="feature-box">
+              <h3>Comfortable Accommodation</h3>
+              <p>
+                Clean, verified, and cozy hotels selected close to major
+                sightseeing attractions and markets.
+              </p>
+              <ul>
+                <li>Hygienic rooms with basic modern amenities</li>
+                <li>Family and group room choices available</li>
+              </ul>
+            </article>
+
+            <article class="feature-box">
+              <h3>Experienced Travel Guides</h3>
+              <p>
+                Friendly, knowledgeable local guides who help you explore each
+                destination safely and smoothly.
+              </p>
+              <ul>
+                <li>Guided local tours with cultural insights</li>
+                <li>Well-paced daily schedules for all age groups</li>
+              </ul>
+            </article>
+
+            <article class="feature-box">
+              <h3>Friendly Customer Support</h3>
+              <p>
+                Polite assistance to answer your travel questions before
+                booking, during transit, and on tour.
+              </p>
+              <ul>
+                <li>Quick help with itinerary questions and tips</li>
+                <li>Dedicated sample trip coordinator contact</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="stats">
+            <div class="stat-box">
+              <p class="stat-number">500+</p>
+              <p>Sample Trips Planned</p>
+            </div>
+            <div class="stat-box">
+              <p class="stat-number">25+</p>
+              <p>Popular Destinations</p>
+            </div>
+            <div class="stat-box">
+              <p class="stat-number">4.9 / 5</p>
+              <p>Sample Customer Rating</p>
+            </div>
+            <div class="stat-box">
+              <p class="stat-number">24/7</p>
+              <p>Travel Assistance (Demo)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews -->
+      <section id="reviews" class="section bg-light">
+        <div class="container">
+          <h2>What Our Customers Say</h2>
+          <p class="section-intro">
+            Read sample feedback shared by travellers who explored destinations
+            with PJ Travel.
+          </p>
+
+          <div class="reviews">
+            <article class="review-card">
+              <h3>Rahul Sharma</h3>
+              <p class="review-trip">Manali Trip</p>
+              <p class="stars">★★★★★ (5/5)</p>
+              <p>
+                "The Manali trip was well organised and affordable. We really
+                enjoyed the experience."
+              </p>
+            </article>
+
+            <article class="review-card">
+              <h3>Priya Verma</h3>
+              <p class="review-trip">Goa Holiday</p>
+              <p class="stars">★★★★★ (5/5)</p>
+              <p>
+                "Our Goa vacation was amazing. The hotel and sightseeing
+                arrangements were good."
+              </p>
+            </article>
+
+            <article class="review-card">
+              <h3>Aman Gupta</h3>
+              <p class="review-trip">Bali Adventure</p>
+              <p class="stars">★★★★★ (5/5)</p>
+              <p>
+                "A great experience with PJ Travel. The booking process was
+                simple."
+              </p>
+            </article>
+
+            <article class="review-card">
+              <h3>Neha Kapoor</h3>
+              <p class="review-trip">Maldives Escape</p>
+              <p class="stars">★★★★★ (5/5)</p>
+              <p>
+                "Everything from airport pickup to our island resort stay was
+                smooth, relaxing, and well timed."
+              </p>
+            </article>
+
+            <article class="review-card">
+              <h3>Rohan Mehta</h3>
+              <p class="review-trip">Paris Discovery</p>
+              <p class="stars">★★★★★ (5/5)</p>
+              <p>
+                "Loved the Paris sightseeing schedule. We got to see major
+                landmarks without feeling rushed."
+              </p>
+            </article>
+
+            <article class="review-card">
+              <h3>Sneha Nair</h3>
+              <p class="review-trip">New York Tour</p>
+              <p class="stars">★★★★☆ (4/5)</p>
+              <p>
+                "Comfortable stay in the city and very helpful guidance from the
+                support team throughout the trip."
+              </p>
+            </article>
+          </div>
+
+          <p class="reviews-note">
+            All customer testimonials and ratings shown above are sample
+            demonstration entries for this project.
+          </p>
+        </div>
+      </section>
+
+      <!-- Travel Inquiry Form and Travel Tips -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 id="contact-heading">Plan Your Next Trip</h2>
+          <p class="section-intro">
+            Fill in your travel details below to try our trip inquiry form.
+          </p>
+
+          <div class="contact-layout">
+            <form
+              class="contact-form"
+              action="#contact"
+              method="get"
+              aria-labelledby="contact-heading"
+            >
+              <h3>Send Your Trip Inquiry</h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="full-name">Full Name *</label>
+                  <input
+                    type="text"
+                    id="full-name"
+                    name="full-name"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@email.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone Number (10 digits) *</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="9876543210"
+                    pattern="[0-9]{10}"
+                    autocomplete="tel"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="destination">Select Destination *</label>
+                  <select id="destination" name="destination" required>
+                    <option value="">-- Choose a destination --</option>
+                    <option value="maldives">Maldives</option>
+                    <option value="paris">Paris</option>
+                    <option value="bali">Bali</option>
+                    <option value="newyork">New York</option>
+                    <option value="manali">Manali</option>
+                    <option value="goa">Goa</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="travel-date">Travel Date *</label>
+                  <input
+                    type="date"
+                    id="travel-date"
+                    name="travel-date"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="travellers">Number of Travellers *</label>
+                  <input
+                    type="number"
+                    id="travellers"
+                    name="travellers"
+                    min="1"
+                    max="20"
+                    placeholder="e.g. 2"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Additional Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="3"
+                  placeholder="Any preferences or questions about your trip..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn">Submit Inquiry</button>
+
+              <p class="form-note">
+                Note: This is a demonstration form using HTML5 browser
+                validation only. No data is sent to any backend server.
+              </p>
+            </form>
+
+            <!-- Travel Tips Sidebar -->
+            <aside class="tips" aria-label="Travel tips">
+              <h3>Useful Travel Tips</h3>
+              <ul>
+                <li>Carry your identity documents.</li>
+                <li>Check the weather before travelling.</li>
+                <li>Pack according to your destination.</li>
+                <li>Keep emergency contact numbers available.</li>
+              </ul>
+
+              <h3>How Trip Planning Works</h3>
+              <ol>
+                <li>Choose your favourite destination and package.</li>
+                <li>Fill out the sample inquiry form with dates.</li>
+                <li>Review the itinerary and travel checklist.</li>
+              </ol>
+
+              <h3>Support Desk (Demo)</h3>
+              <p>Mon – Sat: 9:30 AM – 6:30 PM</p>
+              <p>Email: info@pjtravel.example</p>
+              <p>Phone: +91 98765 43210 (Sample)</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-col">
+            <h3>PJ Travel</h3>
+            <p>
+              Your friendly travel agency helping students and families plan
+              simple, memorable vacations across India and abroad.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <nav aria-label="Footer">
+              <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#itinerary">Itinerary</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact Details</h3>
+            <p>Email: Piyushjain1857@gail.com</p>
+            <p>Phone: +91 8595850153</p>
+            <p>Address: 123 Campus Road, New Delhi</p>
+
+            <div class="social-links">
+              <a href="#contact" aria-label="PJ Travel on Facebook">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"
+                  />
+                </svg>
+              </a>
+              <a href="#contact" aria-label="PJ Travel on Instagram">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"
+                  />
+                </svg>
+              </a>
+              <a href="#contact" aria-label="PJ Travel on X">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <p class="copyright">&copy; 2026 PJ Travel</p>
+      </div>
+    </footer>
+  </body>
+</html>
