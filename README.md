@@ -1,8 +1,7 @@
 # PJ Travel
 
 ## Project Theme
-Travel Agency Website (Web Development I Lab Assignment 5)
-
+Travel Agency Website
 ## Description
 PJ Travel is a simple responsive travel agency website made with basic HTML5 and CSS3. All prices, reviews, and contact details are sample data for demonstration.
 
