@@ -7,6 +7,12 @@
 
 html {
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+img {
+    max-width: 100%;
 }
 
 body {
@@ -472,7 +478,7 @@ textarea:focus-visible {
 .form-group textarea {
     width: 100%;
     padding: 10px;
-    font-size: 15px;
+    font-size: 16px;
     border: 1px solid gray;
     border-radius: 5px;
     background-color: white;
