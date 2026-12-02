@@ -170,6 +170,7 @@ textarea:focus-visible {
     from {
         opacity: 0;
     }
+
     to {
         opacity: 1;
     }
@@ -658,7 +659,7 @@ textarea:focus-visible {
         left: 10px;
     }
 
-    .menu-toggle:focus-visible + .menu-btn {
+    .menu-toggle:focus-visible+.menu-btn {
         outline: 2px solid darkblue;
         outline-offset: 2px;
     }
@@ -672,7 +673,7 @@ textarea:focus-visible {
         width: 100%;
     }
 
-    .menu-toggle:checked ~ nav {
+    .menu-toggle:checked~nav {
         display: block;
     }
 

@@ -8,7 +8,7 @@ PJ Travel is a simple responsive travel agency website made with basic HTML5 and
 - CSS3
 - CSS Flexbox
 - CSS Grid
-- Media Queries
+
 
 ## Website Sections
 1. Header & Fixed Navigation Bar
